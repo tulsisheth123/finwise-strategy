@@ -36,4 +36,5 @@ _____
 I'm experimenting with a content-driven loop because paid acquisition has stopped scaling, and content builds up over time without a cost per click. FinWise's activated users generate financial data that can become anonymized benchmarks (cash runway, margins, payment terms by industry) that no competitor can copy. A calculator built on that content also lets visitors try FinWise with their own numbers before signing up, so activation starts on the content page.
 
 _____
+<img width="2720" height="1600" alt="finwise_content_growth_loop" src="https://github.com/user-attachments/assets/69760816-6251-4792-baca-652687908ef8" />
 
