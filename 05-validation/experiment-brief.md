@@ -4,27 +4,32 @@
 
 ## Method
 
-_The test design (A/B, Multi-Armed Bandit, Holdout, Geo or Switchback) and why it fits your hypothesis._
+**Method:** A/B Test
+
+**Why:** I'm leveraging a standard A/B as I'm comparing two separate onboarding flows and want to see the associated change on activation with it. If need be, we could do a holdout testing to test behaviors long-term. keep about 10% of trials on the old flow for 90 days afterward to read the retention impact
 
 _____
 
 ## Hypothesis + primary metric
 
-_If we change X for Y users, we expect to see Z._
+If we replace today's onboarding with the four-screen flow that goes from sign-up to the user's own 30-day cash forecast, ending with "Send me this every Monday." for all new trial sign-ups, randomized 50/50 at sign-up. Existing trials and paid customers are excluded., we expect to see more new trials see their forecast in the first session and come back to it within 7 days..
 
-_Your primary metric and your success threshold._
+**Primary metric:** % of new trials that see their forecast in their first session and return to it within 7 days /// onboarding completion rate / Time to first value
+
+**Success threshold:** We'd want the trial completion to move relatively by 20%
 
 _____
 
 ## Guardrail + read date
 
-- **Guardrail:** _the metric that must not get worse, and by how much._
-- **Read date:** _when you'll read the results, set before you start._
+- **Guardrail:** Trial sign-up completion must not fall by more than 5%
+- **Read date:** Around 60 days
 
 _____
 
 ## Next moves
 
-_Your next move if it clears your threshold, and if it doesn't._
+- **If it clears your threshold:** Roll it out
+- **If it doesn't:** Pause, look at the funnel and see where the leakages are. Did any bugs happen, is the feature working properly for the experiment group vs control group. Understand why and should we create new enhancements and changes that further prove out the hypothesis or do we roll back
 
 _____
