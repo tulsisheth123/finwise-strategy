@@ -27,6 +27,7 @@ _____
 
 FinWise Pricing Recommendation: Move to Freemium
 Dec 17, 2026 · @Tulsi · For: Leadership team
+
 The problem
 FinWise has a value-creation problem and somewhat of a product/market fit: most trial users never experience the product’s value before the trial ends.
 
